@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdbool.h>
+#include <string.h>
 
 int main(){
 
@@ -203,6 +204,7 @@ int main(){
     float gpa2 = 0.0f;
     char grade2 = '\0';
     char name2[30] = " ";
+    char name3[50] = " ";
     
     printf("Enter your age: ");
     scanf("%d", &age2);
@@ -216,10 +218,18 @@ int main(){
     printf("Enter your first name: ");
     scanf(" %s", &name2);
 
+    getchar();
+    printf("Enter your full name: ");
+    fgets(name3, sizeof(name), stdin);
+    name3[strlen(name) - 1] = '\0';
+    
+
+
     printf("%d\n", age2);
     printf("%f\n", gpa2);
     printf("%c\n", grade2);
-    printf("%s\n", name2);
+    printf(" %s\n", name2);
+    printf(" %s\n", name3);
 
 
 
